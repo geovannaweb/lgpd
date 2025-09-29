@@ -1,0 +1,16 @@
+*{
+font-size: 20px;
+margin: 20px;
+}
+main{
+text-align: center;
+justify-content: center;
+}
+p{
+    text-align: left;
+    text-align: justify;
+}
+li{
+    list-style-type: upper-roman;
+    text-align: left;
+}
